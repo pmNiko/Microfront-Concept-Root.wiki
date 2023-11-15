@@ -20,3 +20,9 @@
 
 
 [react-error-boundary](https://github.com/bvaughn/react-error-boundary)
+
+
+[A deep dive into Micro-frontend Architecture](https://www.linkedin.com/pulse/deep-dive-micro-frontend-architecture-homecreditvn%3FtrackingId=ORfZy2FUXjvaFkmYC6Y1WQ%253D%253D/?trackingId=ORfZy2FUXjvaFkmYC6Y1WQ%3D%3D)
+
+[Building micro-frontends with Vite & Module Federation: A Practical Tutorial](https://www.linkedin.com/pulse/building-micro-frontends-vite-module-federation-practical/)
+
