@@ -26,7 +26,7 @@
 
 [Building micro-frontends with Vite & Module Federation: A Practical Tutorial](https://www.linkedin.com/pulse/building-micro-frontends-vite-module-federation-practical/)
 
-
+[Microservicios llevados al frontend](https://software-engineering-corner.hashnode.dev/micro-frontend-module-federation-with-vite-for-react#heading-as-a-lazy-loaded-module)
 
 
 ***
